@@ -53,7 +53,7 @@ export default function App() {
       {planets.length > 0 && <SpaceScene planets={planets} selectedId={selectedId} onSelect={select} />}
 
       <header>
-        <button className="brand" onClick={() => select(null)}>Solar Explorer</button>
+        <button className="brand" onClick={() => select(null)}><img src="/logo.svg" alt="" />Solar Explorer</button>
         {token
           ? <button onClick={() => setDrawer(drawer ? null : 'saved')}>Saved planets ({favourites.length})</button>
           : <button onClick={() => setDrawer(drawer ? null : 'login')}>Log in</button>}

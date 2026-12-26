@@ -2,11 +2,19 @@
 
 A 3D website about the solar system. Click a planet to fly to it, read its facts, check your weight there, and save it to your account.
 
-![Home page](docs/home.jpg)
-
-![Saturn](docs/saturn.jpg)
+![Solar Explorer on a laptop and a phone](docs/cover.jpg)
 
 **Built with:** React, Three.js, Node.js, Express and SQLite. The code was written with AI assistance (Claude).
+
+## Demo
+
+![Demo of Solar Explorer](docs/demo.gif)
+
+## Logo and colours
+
+![Logo, font and colours](docs/brand.jpg)
+
+The logo file is `client/public/logo.svg`.
 
 ## Run it
 

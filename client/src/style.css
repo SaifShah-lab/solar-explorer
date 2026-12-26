@@ -21,7 +21,8 @@ form label { display: grid; gap: 4px; color: var(--soft); }
 
 header { position: fixed; z-index: 2; inset: 0 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 20px 32px; pointer-events: none; }
 header button { pointer-events: auto; }
-.brand { padding-left: 0; font-size: 15px; }
+.brand { display: flex; align-items: center; gap: 10px; padding-left: 0; font-size: 15px; }
+.brand img { width: 36px; height: 36px; }
 
 main { position: fixed; z-index: 1; left: 32px; top: 88px; bottom: 100px; width: min(400px, calc(100vw - 64px)); display: flex; flex-direction: column; justify-content: center; pointer-events: none; }
 .intro h1 { font-size: 40px; }
