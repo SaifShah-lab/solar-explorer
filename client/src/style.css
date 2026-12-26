@@ -1,0 +1,64 @@
+:root { color-scheme: dark; --ink: #f1efe9; --soft: #b4b8c4; --line: rgb(180 190 215 / .28); --sun: #ffb347; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: #05060a; color: var(--ink); font: 16px/1.5 'Public Sans Variable', sans-serif; overflow: hidden; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; }
+h1, h2, .brand { font-family: Michroma, sans-serif; font-weight: 400; }
+h1 { margin: 0; line-height: 1.12; text-wrap: balance; }
+h2 { margin: 0; font-size: 18px; }
+p { margin: 0; }
+
+button, input { font: inherit; color: inherit; }
+button { min-height: 44px; padding: 8px 18px; border: 1px solid var(--line); border-radius: 4px; background: rgb(5 6 10 / .6); cursor: pointer; }
+button:hover { border-color: var(--ink); }
+.primary { background: var(--sun); border-color: var(--sun); color: #201200; font-weight: 650; }
+.primary:hover { background: #ffc670; }
+.quiet, .brand { border-color: transparent; background: none; }
+input { min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 4px; background: rgb(5 6 10 / .6); }
+:focus-visible { outline: 2px solid var(--sun); outline-offset: 2px; }
+form { display: grid; gap: 12px; }
+form label { display: grid; gap: 4px; color: var(--soft); }
+[role=alert] { color: #ff9c8a; }
+
+header { position: fixed; z-index: 2; inset: 0 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 20px 32px; pointer-events: none; }
+header button { pointer-events: auto; }
+.brand { padding-left: 0; font-size: 15px; }
+
+main { position: fixed; z-index: 1; left: 32px; top: 88px; bottom: 100px; width: min(400px, calc(100vw - 64px)); display: flex; flex-direction: column; justify-content: center; pointer-events: none; }
+.intro h1 { font-size: 40px; }
+.intro p { margin-top: 16px; color: var(--soft); max-width: 32ch; }
+.panel { max-height: 100%; overflow-y: auto; pointer-events: auto; padding: 2px; }
+.panel h1 { font-size: 46px; }
+.fact { margin: 12px 0 20px; font-size: 18px; }
+dl { display: grid; grid-template-columns: 1fr 1fr; margin: 0 0 20px; border-top: 1px solid var(--line); }
+dl div { padding: 9px 0; border-bottom: 1px solid var(--line); }
+dt { color: var(--soft); font-size: 14px; }
+dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.weight { margin-bottom: 20px; }
+.weight input { width: 76px; min-height: 36px; padding: 4px 8px; }
+output { font-weight: 600; color: var(--sun); }
+
+nav { position: fixed; z-index: 2; inset: auto 0 0; display: flex; justify-content: safe center; gap: 4px; padding: 16px 24px 24px; overflow-x: auto; }
+nav button { display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-color: transparent; white-space: nowrap; }
+nav button[aria-current] { border-color: var(--sun); }
+.dot { width: 12px; height: 12px; flex: none; border-radius: 50%; background: var(--c); }
+.mercury { --c: #9a8f86; } .venus { --c: #e3b569; } .earth { --c: #3f83c4; } .mars { --c: #c8643a; }
+.jupiter { --c: #d0a077; } .saturn { --c: #e4cd98; } .uranus { --c: #a6dde2; } .neptune { --c: #3f68d8; }
+
+.drawer { position: fixed; z-index: 3; top: 84px; right: 32px; width: min(330px, calc(100vw - 32px)); max-height: calc(100vh - 190px); overflow-y: auto; display: grid; gap: 14px; padding: 22px; background: #10131c; border: 1px solid var(--line); border-radius: 6px; }
+.drawer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.drawer li button { display: flex; align-items: center; gap: 10px; width: 100%; }
+.drawer p { color: var(--soft); overflow-wrap: anywhere; }
+.drawer [role=alert] { color: #ff9c8a; }
+.no3d { position: fixed; top: 76px; left: 32px; color: var(--soft); }
+
+@media (max-width: 759px) {
+  header { padding: 12px 16px; }
+  main { left: 16px; top: 72px; bottom: 84px; width: calc(100vw - 32px); justify-content: flex-start; }
+  .intro h1 { font-size: 28px; }
+  main:has(.panel) { top: 46vh; }
+  .panel h1 { font-size: 28px; }
+  .fact { margin: 8px 0 14px; font-size: 16px; }
+  nav { justify-content: flex-start; padding: 10px 16px 18px; }
+  .drawer { right: 16px; top: 68px; }
+  main:has(.panel), nav { background: #05060a; }
+}
